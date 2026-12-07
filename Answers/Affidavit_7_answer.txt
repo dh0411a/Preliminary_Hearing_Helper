@@ -1,0 +1,16 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Darius Anthony Vance committed aggravated assault in the first degree under 18 Pa.C.S. § 2702(a)(1) based on the facts set forth in Affidavit_7.
+
+RULE:
+18 Pa.C.S. § 2702(a)(1) defines aggravated assault as a person who (1) attempts to cause serious bodily injury to another, or causes such injury intentionally, knowingly or recklessly, **under circumstances manifesting extreme indifference to the value of human life**.  To satisfy a prima facie case, the State must prove each of the following elements:
+1. The defendant caused (or attempted to cause) **serious bodily injury** to another person.
+2. The defendant acted **intentionally, knowingly, or recklessly**.
+3. The conduct occurred **under circumstances manifesting extreme indifference to human life** (e.g., use of a deadly weapon, or conduct that shows a disregard for the victim’s life).
+
+ANALYSIS:
+1. **Serious Bodily Injury** – The affidavit reports that after being struck with an aluminum baseball bat, the victim, Arthur Pendelton, suffered a *depressed skull fracture, epidural hematoma, and severe traumatic brain injury* requiring emergency craniotomy.  These injuries constitute **serious bodily injury** as defined by Pennsylvania law (life‑threatening injuries that cause a substantial risk of death or serious permanent impairment).  The fact pattern therefore satisfies element 1.
+2. **Intentional/Knowing/Reckless Conduct** – The affidavit details that Vance “retrieved a baseball bat from the trunk of his vehicle,” approached the victim from behind, and “struck him…with maximum force,” delivering multiple blows before fleeing.  The purposeful retrieval and use of the bat, coupled with the multiple strikes, demonstrate **intentional conduct**.  Even if the State argued recklessness, the facts more strongly support intent.  Element 2 is satisfied.
+3. **Extreme Indifference to Human Life** – The use of a **deadly weapon** (an aluminum baseball bat) to inflict multiple blows to the head and face, resulting in life‑threatening injuries, is precisely the type of conduct the statute describes as manifesting *extreme indifference to the value of human life*.  The victim was left unconscious and bleeding, indicating Vance’s disregard for the victim’s survival.  Thus, element 3 is met.
+
+CONCLUSION:
+Based on the affidavit, the Commonwealth is likely able to establish a **prima facie case** for aggravated assault in the first degree under 18 Pa.C.S. § 2702(a)(1).  All three statutory elements—serious bodily injury, intentional/reckless conduct, and extreme indifference to human life—are supported by the factual allegations.  Accordingly, the State can move forward with the charge.

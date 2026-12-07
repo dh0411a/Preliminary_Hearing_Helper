@@ -1,0 +1,27 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Christopher Ryan Hayes committed kidnapping under 18 Pa.C.S. § 2901(a) (kidnapping of a minor) based on the facts set forth in Affidavit 18.
+
+RULE:
+Under 18 Pa.C.S. § 2901(a) a person is guilty of kidnapping if he:
+1. Unlawfully removes another a substantial distance from the place where he is found, **or** unlawfully confines another for a substantial period in a place of isolation, **and**
+2. Acts with any of the following intents: (1) to hold for ransom or as a hostage; (2) to facilitate the commission of a felony or flight thereafter; (3) to inflict bodily injury or terrorize the victim; or (4) to interfere with the performance by public officials of any governmental or political function.
+
+For a minor (subsection (a.1)), the removal or confinement is unlawful if it is accomplished by force, threat, deception, **or, if the child is under 14, without the consent of a parent, guardian, or other person responsible for the child’s welfare** (see § 2901(b)(2)).
+
+A prima‑facie case requires that the State present evidence sufficient to support each element of the crime; the burden is low – the State must show that the facts **could** satisfy each element.
+
+ANALYSIS:
+1. **Removal of a minor a “substantial distance.”**
+   - The affidavit states Hayes was to deliver his 7‑year‑old son to the mother at a police‑department drop‑off location at 17:00. He arrived at 18:05 and handed the child to the mother. The child was therefore moved from the police department to the mother’s custody. While the statute requires a “substantial distance,” the facts suggest a short, routine visitation transfer (likely a few blocks). The affidavit provides no evidence that the distance was substantial. *Result:* This element is **not clearly satisfied**.
+
+2. **Unlawfulness of the removal.**
+   - Hayes possessed **legal custodial visitation rights**. The mother, Morgan Hayes, expressly requested the child and communicated with him. The affidavit notes Hayes maintained communication, shared his GPS location, and ultimately delivered the child unharmed. Because the child’s parent/guardian consented to the visitation, the removal was **not without consent**. Under § 2901(b)(2), a removal of a child under 14 is unlawful only if it occurs **without** parental consent. Consequently, the unlawful‑removal element **fails**.
+
+3. **Intent requirement (any listed purpose).**
+   - The affidavit contains no allegation that Hayes intended to hold the child for ransom, facilitate a felony, inflict injury, or interfere with governmental functions. Hayes merely cited a traffic delay and eventually complied with the visitation order. No evidence of deceit, threat, or force is present. Therefore, the **intent element is not satisfied**.
+
+4. **Confinement element (alternative to removal).**
+   - The facts do not indicate that Hayes confined the child for a “substantial period” in isolation; the child remained with Hayes during the traffic delay, but this was a brief, non‑isolated circumstance and occurred with parental knowledge. Hence, the confinement element is **absent**.
+
+CONCLUSION:
+The Commonwealth is unlikely to meet the prima‑facie threshold for kidnapping under 18 Pa.C.S. § 2901(a). While the affidavit shows that a minor was moved, the removal was **lawful** because the parent consented, and there is **no evidence of the requisite intent**. Accordingly, the State cannot satisfy the essential elements of unlawful removal (or confinement) and the required intent. The prima‑facie case fails. Elements potentially satisfied: movement of the child (but not necessarily “substantial distance”). Elements not satisfied: unlawful nature of the removal, intent, and confinement.

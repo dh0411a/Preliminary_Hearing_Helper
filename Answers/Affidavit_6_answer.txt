@@ -1,0 +1,26 @@
+LEGAL ANALYSIS – AFFIDAVIT_6
+
+Charge: 18 Pa.C.S. § 3502(a)(2) – Burglary (Felony 2nd Degree)
+Statutory Elements (per § 3502(a))
+1. **Entry** – The defendant must *enter* a building, occupied structure, or separately secured portion thereof that is adapted for overnight accommodations.
+2. **Intent** – At the time of entry, the defendant must have the *intent to commit a crime therein* (the “underlying crime”).
+3. **Presence of Persons** – For the § 3502(a)(2) version (felony of the second degree), the building must be adapted for overnight accommodations **and no person be present** at the time of the offense.
+4. **Lack of a Defense** – The defendant must not be licensed or privileged to be on the premises (see § 3502(b)(3)).
+
+Facts from Affidavit_6
+- Cole was **invited** into the apartment at ~18:00 to watch a football game.  The invitation constitutes a license/privilege to be on the premises.
+- The apartment is an overnight‑accommodation building; a person (the complainant, David Miller) was present throughout.
+- After a dispute, Miller asked Cole to leave.  Cole **argued for ~2 minutes**, then **gathered his jacket, walked out, and closed the door**.
+- Both parties and the officer affirmed that Cole **entered with explicit invitation and consent**, and **had no intent to commit any crime** while inside.  No property was taken, damaged, threatened, or any force used.
+- No underlying crime (theft, assault, etc.) was contemplated or attempted.
+
+Element‑by‑Element Evaluation
+1. **Entry** – Satisfied. Cole entered the apartment (a building adapted for overnight accommodations).
+2. **Intent to Commit a Crime** – *Not satisfied*. The affidavit expressly states that Cole “did not possess or form the intent to commit a crime” and that no crime was contemplated.
+3. **No Person Present** – *Not satisfied*. The complainant was present the entire time; therefore the applicable subsection is § 3502(a)(1)(ii) (person present) rather than (a)(2). Even under that subsection, the intent element is missing.
+4. **License/Privilege** – *Not satisfied*. Cole was expressly invited, giving him a lawful privilege to be on the premises. This is a statutory defense under § 3502(b)(3).
+
+Conclusion – Prima Facie Viability
+A prima facie case for burglary requires proof of all statutory elements. While entry is proven, **the essential element of intent to commit a crime at the time of entry is lacking**, and the defendant had a lawful privilege to be on the premises. Because the intent element is absent and a statutory defense applies, the State **cannot meet the prima facie burden** for 18 Pa.C.S. § 3502(a)(2). The charge is therefore unsupported by the facts in Affidavit 6.
+
+Result: **State is unlikely to satisfy a prima facie case for burglary against Jordan Michael Cole** based on the information provided.

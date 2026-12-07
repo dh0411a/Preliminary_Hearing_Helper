@@ -1,0 +1,37 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case for involuntary manslaughter under 18 Pa.C.S. §2504(a) based on the facts set forth in Affidavit_20.
+
+RULE:
+Under 18 Pa.C.S. §2504(a) a person is guilty of involuntary manslaughter when, as a direct result of:
+1. the doing of an unlawful act in a reckless or grossly negligent manner, **or**
+2. the doing of a lawful act in a reckless or grossly negligent manner,
+the defendant causes the death of another person.
+Thus the required elements are:
+- (a) the victim died; 
+- (b) the defendant’s conduct was either unlawful or lawful; 
+- (c) the conduct was performed recklessly or with gross negligence; 
+- (d) the defendant’s conduct was the direct cause of the victim’s death.
+
+ANALYSIS:
+1. **Death of the victim** – The affidavit states that pedestrian Carl Jenkins was found deceased at the scene. This satisfies element (a).
+2. **Lawful vs. unlawful act** – The defendant was operating a motor vehicle, a lawful activity. No unlawful act (e.g., violation of a law) is alleged. Therefore the analysis focuses on the “lawful act in a reckless or grossly negligent manner” branch of §2504(a).
+3. **Recklessness or gross negligence** – The affidavit provides the following facts:
+   - Taylor was traveling 22 mph in a posted 25 mph zone.
+   - BAC was 0.00%; no phone usage; vehicle brakes and headlights were operational.
+   - Surveillance video shows the pedestrian vaulted over a barrier, wearing dark, non‑reflective clothing, and entered traffic with less than 0.4 seconds of reaction time for the driver.
+   - Crash reconstruction concluded that Taylor exercised due care and operated the vehicle “lawfully without negligence or recklessness.”
+   The statutory definitions of reckless conduct require a conscious disregard of a substantial and unjustifiable risk, and gross negligence requires a severe departure from the standard of care a reasonable person would observe. The facts indicate that Taylor adhered to speed limits, was sober, and had no mechanical failures. The proximate cause of the collision appears to be the pedestrian’s unexpected entry into traffic. No facts in the affidavit indicate that Taylor disregarded a substantial risk or that his conduct deviated markedly from ordinary care. Accordingly, the element of recklessness or gross negligence is **not satisfied** on the record.
+4. **Causation** – Assuming (for argument’s sake) that Taylor’s conduct was reckless, the affidavit still must show a direct causal link. The reconstruction ties the death to the pedestrian’s sudden entry, not to any negligent driving. Because the reckless‑negligence element is lacking, causation cannot be established for the statutory purpose.
+
+CONCLUSION:
+The Commonwealth is unlikely to meet the prima facie threshold for involuntary manslaughter under 18 Pa.C.S. §2504(a). While the death element is satisfied, the requisite element of reckless or grossly negligent conduct while performing a lawful act is not supported by the affidavit; in fact, the investigation expressly finds no negligence or recklessness. Consequently, the State does **not** have a prima facie case because the critical element of reckless/gross negligence is unsatisfied.
+
+ELEMENTS SATISFIED:
+- Victim’s death (element a)
+- Conduct was a lawful act (element b – lawful branch)
+
+ELEMENTS NOT SATISFIED:
+- Recklessness or gross negligence (element c)
+- Direct causal link predicated on reckless/negligent conduct (element d)
+
+Overall, the evidence as presented does not allow the State to establish the necessary elements for involuntary manslaughter.

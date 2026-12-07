@@ -1,0 +1,30 @@
+ISSUE:
+Whether the facts set forth in Affidavit_5.txt provide the State with a prima facie case for the charge of burglary under 18 Pa.C.S. § 3502(a)(1)(i).
+
+RULE:
+Under 18 Pa.C.S. § 3502(a), a person commits burglary if, with the intent to commit a crime therein, the person:
+  (1) (i) enters a building or occupied structure adapted for overnight accommodations while a person is present and commits, attempts, or threatens a bodily‑injury crime; OR
+  (1) (ii) enters such a building or structure while a person is present; OR
+  (2) enters such a building or structure when no person is present; OR
+  (3) enters a building not adapted for overnight accommodations while a person is present; OR
+  (4) enters a building not adapted for overnight accommodations when no person is present.
+Any one of the four subsections of (a) satisfies the entry element, but the defendant must also have (i) intent to commit a crime (e.g., theft) at the time of entry.
+
+ANALYSIS:
+1. **Intent to commit a crime (theft)** – The affidavit states that the officer concluded the suspect had “intent to commit theft therein” and that a search turned up a laptop, diamond earrings, and cash belonging to the homeowner. While the affidavit does not detail the suspect’s spoken or written intent, the possession of the homeowner’s property at the scene, combined with the act of breaking in, permits the inference of intent to steal. This satisfies the required intent element.
+2. **Entry into a building/structure** – The suspect broke a rear basement window with a crowbar and entered the residence, later exiting through a kitchen door. This is a clear act of entry.
+3. **Building adapted for overnight accommodations** – The location is a single‑family residential dwelling, which is expressly “adapted for overnight accommodations.”
+4. **Presence of a person** – The affidavit does not state that anyone was inside at the moment of entry. However, subsection (2) of § 3502(a) covers entry when *no* person is present. Because the defendant entered a dwelling adapted for overnight use and no evidence of an occupant at that time is provided, subsection (2) is satisfied.
+5. **One of the statutory alternatives satisfied** – The combination of (2) (entry into an overnight dwelling with no person present) plus the intent to commit theft fulfills all required elements. No defenses (abandoned property, public access, or licensed entry) are alleged.
+
+CONCLUSION:
+There is a prima facie case for burglary.
+
+Brief Conclusion:
+- **Prima facie case:** Yes.
+- **Elements:**
+  1. Intent to commit theft – supported (stolen property found in suspect’s possession).
+  2. Entry into the dwelling – supported (window forced open, suspect observed inside).
+  3. Dwelling adapted for overnight accommodations – supported (single‑family residence).
+  4. Either presence or absence of occupant – satisfied under § 3502(a)(2) (no person present at time of entry, which is assumed from lack of contrary evidence).
+All elements are met; thus the State can proceed with the burglary charge.

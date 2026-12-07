@@ -1,0 +1,14 @@
+Issue:
+Whether the Commonwealth can establish a prima facie case that Gregory Wayne Scott committed indecent exposure under 18 Pa.C.S. § 3127(a) based on the facts set forth in Affidavit 19.
+
+Rule:
+18 Pa.C.S. § 3127(a) defines the crime of indecent exposure.  A person commits indecent exposure if the person (1) exposes his or her genitals in any public place or in any place where other persons are present, and (2) does so under circumstances in which the person knows or should know that the conduct is likely to offend, affront, or alarm those persons.  If the person knows or should have known that any of the persons present are under 16 years of age, the offense is a first‑degree misdemeanor; otherwise it is a second‑degree misdemeanor.
+
+Analysis:
+1. **Exposure of genitals in a public place** – The affidavit states that Scott “dropped his trousers and underwear, intentionally exposing his naked genitals” while standing on a bench in Rose Garden Park, a municipal public park. The park is a public place. The fact therefore satisfies element (1).
+2. **Presence of other persons** – The complainant Amanda Torres was walking the park path with her 6‑year‑old daughter; three independent witnesses also observed the conduct. This satisfies the requirement that other persons were present.
+3. **Knowledge or constructive knowledge that conduct would offend, affront, or alarm** – Scott’s conduct was “intentional” and he “made explicit verbal comments” while exposing himself. The affidavit notes that he “admitted to officers that he exposed himself to shock park patrons.” A reasonable person would know that publicly exposing genitals, especially in the presence of a child, is likely to cause affront or alarm. Accordingly, Scott either knew or should have known that his conduct would offend. This satisfies element (2).
+4. **Minor present** – The affidavit identifies a child of six years old among the persons present. Under subsection (b), the presence of a minor elevates the offense to a first‑degree misdemeanor, but the presence of a minor is not an additional element for a prima facie case under § 3127(a); it only affects the grading of the offense. The fact is nonetheless present and supports the statute’s grading provision.
+
+Conclusion:
+Based on the affidavit, the Commonwealth is likely to meet each element required for a prima facie case of indecent exposure under 18 Pa.C.S. § 3127(a).  The facts demonstrate (1) exposure of genitals in a public place, (2) the presence of other persons, and (3) Scott’s knowledge (or constructive knowledge) that his conduct would offend or alarm, with a minor present, satisfying the grading provision.  Accordingly, the State has a prima facie case; all statutory elements are satisfied.

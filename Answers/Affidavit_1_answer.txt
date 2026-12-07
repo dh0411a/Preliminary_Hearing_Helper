@@ -1,0 +1,48 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Marcus Johnson committed simple assault under 18 Pa.C.S. § 2701(a)(1) based on the facts set forth in Affidavit 1.
+
+RULE:
+Under 18 Pa.C.S. § 2701(a)(1), a person is guilty of simple assault if he:
+1. Attempts to cause, or intentionally, knowingly, or recklessly causes bodily injury to another; **or**
+2. Negligently causes bodily injury to another with a deadly weapon; **or**
+3. Attempts by physical menace to put another in fear of imminent serious bodily injury; **or**
+4. Specific needle‑related conduct (inapplicable here).
+For a prima facie case, the State must prove each element of the relevant subsection:
+- (a) Defendant’s act (attempt or actual) that caused bodily injury;
+- (b) The injury was bodily (i.e., physical harm such as bruising, swelling, pain);
+- (c) Defendant acted with the required mental state – intentional, knowing, or reckless;
+- (d) The victim is another person.
+The grading is a misdemeanor of the second degree unless the conduct falls within the limited exceptions (mutual‑consent fight or child victim), which do not apply here.
+
+ANALYSIS:
+**Element 1 – Act causing bodily injury**
+- Fact: The victim, David Williams, testified that Johnson “struck him once in the left side of his face with a closed fist.”
+- Fact: Independent witness Robert Davis observed Johnson “strike Williams once in the face with a closed fist.”
+- Fact: Officer Mitchell observed “visible redness and slight swelling” on Williams’s left cheek consistent with a strike.
+- The affidavit also notes that Johnson “pushed Williams” but denied punching. The push alone does not constitute a strike, yet the corroborated testimony of a punch satisfies the element that the defendant’s act caused bodily injury.
+**Conclusion:** Satisfied – there is sufficient factual allegation that Johnson’s act (the punch) caused bodily injury.
+
+**Element 2 – Bodily injury occurred**
+- Fact: Williams exhibited “redness and swelling” to his cheek; he reported pain.
+- No medical report is provided, but the observable physical signs constitute bodily injury under Pennsylvania case law (any physical harm, however slight, qualifies as bodily injury).
+**Conclusion:** Satisfied – the affidavit establishes that bodily injury occurred.
+
+**Element 3 – Required mental state (intentional, knowing, or reckless)**
+- Fact: Johnson “denied striking” but admitted “pushing” and described the encounter as a verbal disagreement that escalated.
+- The act of striking someone with a closed fist is generally intentional; a punch is a purposeful act aimed at the victim’s person.
+- Even if Johnson’s testimony casts doubt on intent, the State can rely on the victim’s and independent witness’s accounts that Johnson “struck” him. The State may argue that the act was at least reckless – striking another person when a fight is ongoing is reckless.
+- No evidence suggests the act was accidental; the surrounding facts (verbal altercation, pursuit, and a single closed‑fist blow) support an intentional or at minimum reckless mental state.
+**Conclusion:** Likely satisfied – the facts support a finding of intent or recklessness.
+
+**Element 4 – Victim is another person**
+- Fact: The alleged victim, David Williams, is a distinct individual from the defendant.
+**Conclusion:** Satisfied.
+
+**Additional statutory considerations**
+- The offense is not within the §2701(b) aggravated‑assault exception because there is no allegation of a deadly weapon or serious injury.
+- No mutual‑consent fight is alleged; Williams attempted to leave and did not consent to the altercation.
+- The victim is not a child under 12, eliminating the heightened grading provision.
+Thus, the statutory grading (Misdemeanor of the Second Degree) applies.
+
+CONCLUSION:
+The Commonwealth can plausibly satisfy each element of 18 Pa.C.S. § 2701(a)(1) based on the facts in Affidavit 1. Accordingly, a prima facie case for simple assault exists. All requisite elements – the defendant’s act of striking, the resulting bodily injury, the requisite mental state (intentional or reckless), and the victim being another person – are supported by the affidavit’s factual allegations and corroborating witness statements.

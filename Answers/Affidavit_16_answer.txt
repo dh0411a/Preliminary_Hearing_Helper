@@ -1,0 +1,29 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Alyssa Marie Bennett violated 18 Pa.C.S. § 3925(a) – Receiving Stolen Property.
+
+RULE:
+Under 18 Pa.C.S. § 3925(a) a person is guilty if, **(1)** he intentionally receives, retains, or disposes of movable property of another, **(2)** knowing that the property has been stolen, or believing that it has probably been stolen, **and** **(3)** the property is not received, retained, or disposed of with the intent to restore it to the owner.  The term “receiving” includes acquiring possession, control, or title (¶ b).  A prima‑facie case requires that the State present evidence sufficient to support each element such that a reasonable jury could find the element satisfied.
+
+ANALYSIS:
+
+**Element 1 – Intentional receipt, retention, or disposal of movable property of another.**
+- Fact: Bennett purchased a Sony PlayStation 5 from Mark Davis, paid $450, and possessed the console in the shared apartment. The receipt, PayPal record, and store receipt demonstrate that she acquired possession and title. 
+- The property is “movable” (a gaming console) and belongs to another (the true owner, Karen White, as she reported it stolen). 
+- Bennett’s act of possessing the console satisfies the “receiving/retaining” portion. **Satisfied.**
+
+**Element 2 – Knowledge that the property is stolen, or belief that it was probably stolen.**
+- Fact: Bennett produced documentation showing a legitimate‑looking transaction with the seller, Mark Davis, and stated she bought the console in a public parking lot three weeks earlier. There is no statement or evidence that she knew Davis lacked authority to sell the console. 
+- The affidavit merely alleges the State’s belief that Bennett “retaining the item after White claimed ownership constituted guilty knowledge.” No direct evidence of actual knowledge, nor any circumstantial facts (e.g., suspiciously low price, warning from the seller, or prior criminal conduct) are provided. 
+- Under § 3925(a), “knowing” or “believing it has probably been stolen” must be proved. The record does not show Bennett had any reason to suspect the console was stolen; on the contrary, she had a receipt and paid market value. 
+- Because the affidavit lacks facts establishing knowledge or a reasonable belief of theft, this element is **not satisfied**.
+
+**Element 3 – No intent to restore the property to the owner.**
+- Fact: Bennett refused to return the console to White until reimbursed for her $450 purchase price. This demonstrates an intent to keep the property rather than restore it. 
+- Even if the knowledge element were met, the intent to restore is absent. **Satisfied.**
+
+**Overall Prima Facie Assessment:**
+- Elements 1 and 3 are supported by the affidavit. 
+- Element 2, the essential knowledge or belief component, is unsupported by the factual record. Without proof that Bennett knew—or reasonably believed—the console was stolen, the State cannot meet the statutory requirement. A prima‑facie case therefore **fails** because the knowledge element is missing.
+
+CONCLUSION:
+The Commonwealth is unlikely to satisfy a prima facie case for a violation of 18 Pa.C.S. § 3925(a) based on the information in Affidavit 16. While Bennett intentionally received and retained the movable property and lacked intent to restore it, the affidavit does not provide evidence that she knew or reasonably believed the PlayStation 5 was stolen. Consequently, the State’s case is deficient on the crucial knowledge element, and the charge is unlikely to survive a motion to dismiss for lack of probable cause.

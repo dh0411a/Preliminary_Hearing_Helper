@@ -1,0 +1,34 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Jason Edward Price committed the offense of Receiving Stolen Property under 18 Pa.C.S. § 3925(a) based on the facts set forth in Affidavit 15.
+
+RULE:
+18 Pa.C.S. § 3925(a) makes it unlawful for a person to intentionally receive, retain, or dispose of movable property of another knowing that it has been stolen, or believing that it has probably been stolen, unless the property is received, retained, or disposed of with intent to restore it to the owner.  The elements are:
+1. The property is movable and belongs to another.
+2. The defendant intentionally received, retained, or disposed of the property.
+3. The defendant knew the property was stolen, or believed it was probably stolen.
+4. The defendant did not have intent to restore the property to its owner.
+All elements must be satisfied for a prima facie case.
+
+ANALYSIS:
+Element 1 – Movable property of another:
+- Fact: The bicycle recovered was a Specialized S‑Works carbon‑fiber road bicycle valued at $4,500, described as “movable property.”
+- Fact: The bike matched the stolen‑property report filed by student Nicholas Berg, indicating it was the property of another (the victim).
+- Conclusion: Element 1 is satisfied.
+
+Element 2 – Intentional receipt, retention, or disposal:
+- Fact: Price purchased the bicycle for $100 in cash, a transaction that demonstrates intentional receipt.
+- Fact: He kept the bicycle in his leased storage unit, indicating intentional retention.
+- Conclusion: Element 2 is satisfied.
+
+Element 3 – Knowledge or belief the property was stolen:
+- Fact: During a recorded interview Price stated he knew the price was “unbelievably cheap” and that he ground off the serial numbers “so nobody could trace it back.”
+- Fact: He expressly acknowledged knowing the victim’s name decal was still on the top tube.
+- These statements show a conscious awareness that the bicycle was stolen, satisfying the knowledge requirement (or at minimum, belief it was probably stolen).
+- Conclusion: Element 3 is satisfied.
+
+Element 4 – No intent to restore to owner:
+- Fact: Price admitted purchasing the bike for personal use and took steps to conceal its origin (grinding off serial numbers). There is no indication he intended to return the bike to Nicholas Berg.
+- Conclusion: Element 4 is satisfied.
+
+CONCLUSION:
+All statutory elements of 18 Pa.C.S. § 3925(a) are met by the facts in Affidavit 15. Accordingly, the Commonwealth is likely to establish a prima facie case that Jason Edward Price committed the crime of Receiving Stolen Property. Elements satisfied: (1) movable property of another, (2) intentional receipt/retention, (3) knowledge the property was stolen, and (4) lack of intent to restore the property.

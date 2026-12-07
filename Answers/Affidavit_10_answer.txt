@@ -1,0 +1,26 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Ethan Daniel Ross committed robbery under 18 Pa.C.S. § 3701(a)(1)(v) based on the facts set forth in Affidavit 10.
+
+RULE:
+Robbery is defined in 18 Pa.C.S. § 3701(a)(1).   The relevant subsection for the charge is (v):
+
+> "physically takes or removes property from the person of another by force however slight."
+
+An act is considered "in the course of committing a theft" if it occurs during an attempt to commit theft or in flight after the attempt or commission (¶ 2).  Thus, to prove robbery under (v) the State must show:
+1. The defendant physically took or removed property from another person;
+2. The taking was accomplished by force, however slight; and
+3. The taking occurred in the course of committing a theft (i.e., the defendant was attempting or had committed theft.
+
+A prima facie case requires that each element be supported by the evidence; the State need not prove beyond a reasonable doubt at this stage, only that the facts, if believed, could satisfy the statutory elements.
+
+ANALYSIS:
+1. **Physical taking of property** – The affidavit states that the complainant, Harrison Ford, "opened his wallet, handed ROSS a $5 bill, and ROSS replied ‘God bless you’". The $5 was voluntarily given; there is no allegation that Ross took the money without consent. Therefore, the element of a *physical taking* is not satisfied.
+
+2. **Force however slight** – The body‑worn camera footage confirms Ross "maintained a polite demeanor, used no force, made no physical contact, made no threats of harm, and did not block Ford's movement in any manner."  The statutory phrase "force however slight" requires at least a minimal degree of physical compulsion (e.g., a grab, a push, or any bodily contact that overcomes the victim’s will).  No such force is alleged; the interaction was verbal and consensual.  This element is not met.
+
+3. **In the course of committing theft** – Because there is no proven taking of property, the affidavit provides no indication that Ross was attempting to steal.  The complaint frames the incident as a request for charity, not an attempt to deprive the victim of property through deception or coercion.  Absent evidence of an intent to steal, the act cannot be characterized as being "in the course of committing a theft."
+
+The affidavit also records the complainant’s subjective feeling of being "psychologically intimidated," but intimidation without a threat of immediate bodily injury or physical force does not constitute the statutory "force however slight" required for robbery under (v).  Moreover, the State must prove an objective act of force, not merely a perception.
+
+CONCLUSION:
+The Commonwealth is unlikely to satisfy a prima facie case for robbery under 18 Pa.C.S. § 3701(a)(1)(v) based on Affidavit 10.  The factual record fails to demonstrate that Ross physically took the $5, that any force – however slight – was used, or that the taking occurred in the course of committing theft.  Consequently, the essential elements of the crime are not met, and the State’s charge is deficient at the probable‑cause stage.

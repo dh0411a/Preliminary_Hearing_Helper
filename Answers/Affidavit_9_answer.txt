@@ -1,0 +1,14 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Brandon Keith Miller committed robbery under 18 Pa.C.S. § 3701(a)(1)(ii) based on the facts set forth in Affidavit_9.
+
+RULE:
+Under 18 Pa.C.S. § 3701(a)(1)(ii) a person is guilty of robbery when, *in the course of committing a theft*, he *threatens another with or intentionally puts him in fear of immediate serious bodily injury*.  An act is “in the course of committing a theft” if it occurs during the attempt, commission, or flight from a theft (¶3701(a)(2)).
+
+ANALYSIS:
+1. **Theft** – The affidavit states that the victim, Eleanor Vance, was withdrawing cash ($300) from an ATM.  Miller approached, demanded the cash, and the victim handed over the money, which Miller then “snatched the currency and fled.”  This satisfies the element of taking property of another with intent to deprive, i.e., theft.
+2. **Threat of immediate serious bodily injury** – Miller produced a black semi‑automatic handgun, pressed the barrel against Vance’s ribs, and said, “Give me all the cash right now or I’ll shoot you.”  The use of a firearm and the explicit threat to shoot constitute a threat that places the victim in fear of *immediate serious bodily injury*.
+3. **In the course of committing the theft** – The threat occurred at the moment Miller demanded the cash (the commission of the theft).  Additionally, Miller’s flight while still in possession of the stolen $300 satisfies the statutory definition that the act occurred “in flight after the attempt or commission.”
+4. **Other statutory requirements** – No additional element is required for subsection (a)(1)(ii).  The presence of a loaded firearm reinforces the seriousness of the threat but does not create an extra element.
+
+CONCLUSION:
+All elements of robbery under 18 Pa.C.S. § 3701(a)(1)(ii) are met by the facts in Affidavit_9.  Accordingly, the Commonwealth is likely to satisfy a prima facie case that Brandon Keith Miller committed robbery.  Elements satisfied: (1) theft, (2) threat/fear of immediate serious bodily injury, and (3) the threat occurred in the course of the theft (including flight).

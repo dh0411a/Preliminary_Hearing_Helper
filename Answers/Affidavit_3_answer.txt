@@ -1,0 +1,31 @@
+Issue:
+Whether the State, based on Affidavit of Probable Cause (Affidavit_3.txt), can establish a prima facie case for burglary under 18 Pa.C.S. § 3502.
+
+Rule:
+Under 18 Pa.C.S. § 3502(a), a person commits burglary if, with the intent to commit a crime therein, the person (1) enters a building or occupied structure, or separately secured or occupied portion thereof, that is adapted for overnight accommodations, and the entry falls into one of four categories:
+   (i) a person is present and bodily‑injury crime is committed, attempted, or threatened; 
+   (ii) a person is present; 
+   (iii) no person is present; or 
+   (iv) the structure is not adapted for overnight accommodations, with or without a person present. 
+The prosecution must also show that the defendant lacked a lawful license or privilege to enter (i.e., none of the defenses in § 3502(b) apply).
+
+Analysis:
+1. **Entry into a building/structure adapted for overnight accommodations.**
+   - The affidavit identifies the location as a "residence" at 125 Oak Street. A residence is a building adapted for overnight accommodations. ✓
+2. **Intent to commit a crime therein.**
+   - The affiant states that there is probable cause to believe Miller entered "with the intent to commit a crime inside." The witness observed Miller entering without permission, and the homeowner reported missing television, laptop, and jewelry. While the affidavit does not detail the defendant’s mental state, the explicit statement of intent, together with the surrounding circumstances (unauthorized entry and theft), satisfies the intent element. ✓
+3. **Category of entry.**
+   - The affidavit does not mention anyone being present at the time of the entry. The homeowner only reported the burglary after the fact. Accordingly, the entry fits § 3502(a)(2): entry into a building adapted for overnight accommodations when no person is present. ✓
+4. **Lack of lawful license or privilege.**
+   - The affidavit notes that Miller "did not have authorization to enter the property" and that the witness saw him enter "without permission." No indication that the building was abandoned, open to the public, or that Miller possessed a license/privilege. Therefore, none of the defenses in § 3502(b) apply. ✓
+
+Conclusion:
+The State can satisfy each element of burglary under 18 Pa.C.S. § 3502. Accordingly, there is a prima facie case.
+
+Prima Facie Summary:
+- **Element 1 – Entry into a building adapted for overnight accommodations:** Supported (residence).
+- **Element 2 – Intent to commit a crime therein:** Supported (affiant’s statement and theft of items).
+- **Element 3 – Entry falls under subsection (a)(2) (no person present):** Supported (no mention of occupants).
+- **Element 4 – No lawful license or privilege; no applicable defenses:** Supported (no authorization, not abandoned, not public).
+
+Result: Prima facie case established.

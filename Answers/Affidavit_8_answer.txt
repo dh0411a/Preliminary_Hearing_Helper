@@ -1,0 +1,22 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case for the charge of Aggravated Assault, 18 Pa.C.S. §2702(a)(1), based on the facts set forth in Affidavit_8.
+
+RULE:
+Under 18 Pa.C.S. §2702(a)(1), a defendant is guilty of aggravated assault if the defendant (1) attempts to cause serious bodily injury to another, or (2) causes such injury intentionally, knowingly, or recklessly under circumstances manifesting extreme indifference to the value of human life.  To satisfy a prima facie case, the State must produce evidence of:
+  a. An act by the defendant that was directed at the victim with the purpose of causing serious bodily injury, **or**
+  b. Conduct that resulted in serious bodily injury and was performed intentionally, knowingly, or recklessly, and the circumstances demonstrate extreme indifference to human life.
+  "Serious bodily injury" is generally defined as injury that creates a substantial risk of death, serious disfigurement, or long‑term impairment.
+
+ANALYSIS:
+1. **Attempt to cause serious bodily injury** – The affidavit reports that Samantha Brooks unintentionally brushed past Gerald Thorne, spilling lukewarm coffee on his jacket and shoe. There is no allegation that Brooks intended to injure Thorne, nor any indication that she took a substantial step toward causing injury. The contact was accidental, caused by a crowded platform and a push from another commuter. Thus the element of *intentional* or *reckless* attempt is not satisfied.
+
+2. **Serious bodily injury was caused** – Thorne exhibited no physical injury: "no reddening, swelling, or pain," and he declined a medical evaluation. The spilled coffee caused only wet clothing, which does not rise to the level of serious bodily injury. Accordingly, the factual record lacks the requisite injury element.
+
+3. **Recklessness or extreme indifference** – Recklessness requires that the defendant consciously disregarded a substantial and unjustifiable risk of causing serious injury. Brooke’s conduct—carrying a coffee cup in a crowded subway and momentarily losing balance—does not rise to a conscious disregard of a risk of serious injury, especially given the trivial nature of the resulting contact. No circumstances in the affidavit demonstrate the extreme indifference to human life that the statute requires.
+
+CONCLUSION:
+The State’s evidence, as presented in Affidavit_8, fails to satisfy the essential elements of 18 Pa.C.S. §2702(a)(1). Neither a purposeful or reckless attempt to cause serious bodily injury nor the actual infliction of serious bodily injury is established. Consequently, the Commonwealth is unlikely to meet the low threshold of a prima facie case for aggravated assault in this instance. The elements that remain unsatisfied are:
+  • Element of intent/recklessness to cause injury.
+  • Element of serious bodily injury (actual injury).
+  • Element of extreme indifference to human life.
+Therefore, the State will not be able to sustain a prima facie case for the charge based on the affidavit’s facts.

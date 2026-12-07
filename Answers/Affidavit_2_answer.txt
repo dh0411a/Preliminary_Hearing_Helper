@@ -1,0 +1,28 @@
+IRAC ANALYSIS – AFFIDAVIT_2
+
+**Issue**
+Whether the State can establish a prima facie case that Christopher Miller committed rape under 18 Pa.C.S. § 3121(a)(1) – i.e., engaged in sexual intercourse with Emily Carter by forcible compulsion.
+
+**Rules**
+18 Pa.C.S. § 3121(a) defines rape as a first‑degree felony when a person engages in sexual intercourse with a complainant (1) **by forcible compulsion**, or by other enumerated means.  For a charge under subsection (a)(1), the prosecution must prove two distinct elements:
+1. **Sexual intercourse** – penetration‑type sexual activity between the defendant and the complainant.
+2. **Forcible compulsion** – the defendant used actual physical force, or a threat of physical force, that overcame the complainant’s resistance.  (See *Commonwealth v. Kwiatkowski*, 227 A.3d 809 (Pa. 2020) interpreting “forcible compulsion” as requiring proof of actual force used to restrain or overcome the victim’s will.)
+Both elements must be supported by the factual record; the burden is on the State to produce sufficient facts to survive a motion to dismiss.
+
+**Analysis**
+| Element | Facts in Affidavit 2 | Support / Gap |
+|---------|----------------------|--------------|
+| 1. Sexual intercourse | Victim (Emily Carter) states Miller “engaged in sexual intercourse with her against her will.” The affidavit notes the victim was taken to a hospital for forensic examination. | The victim’s direct allegation, coupled with the medical response, satisfies the element of intercourse. No contradictory evidence is presented. |
+| 2. Forcible compulsion | • Carter told Miller she did not want to engage in sexual activity and attempted to leave the room.
+• Carter says Miller “physically restrained her and used force to prevent her from leaving.”
+• Witness Sarah Thompson heard Carter repeatedly telling Miller to stop, indicating verbal resistance.
+• Officer observed Carter visibly distressed; EMS response and forensic exam further corroborate non‑consensual activity.
+| The affidavit provides specific factual allegations that Miller employed physical force to restrain the victim and proceeded with intercourse despite her expressed refusal. The witness corroborates the victim’s statements of resistance. This meets the statutory requirement of “forcible compulsion” because actual force (physical restraint) was used to overcome the victim’s will. |
+
+No elements are missing; the affidavit does not need to prove the severity of any injury beyond establishing lack of consent, which is already met. The statutory language does not require proof of serious bodily injury for subsection (a)(1). Therefore, the factual content of Affidavit 2 is sufficient to support each element of the charged offense.
+
+**Conclusion**
+The State is able to satisfy a prima facie case for rape under 18 Pa.C.S. § 3121(a)(1). Both statutory elements are supported by the affidavit:
+1. **Sexual intercourse** – affirmed by the victim’s statement and corroborating circumstances.
+2. **Forcible compulsion** – affirmed by the victim’s account of physical restraint, the witness’s observation of repeated objections, and the officer’s assessment of the victim’s distress.
+Accordingly, the affidavit provides the requisite factual foundation for the charge; a motion to dismiss on the ground of insufficient facts should be denied.

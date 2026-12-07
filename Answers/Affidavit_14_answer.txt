@@ -1,0 +1,20 @@
+Issue:
+Whether the Commonwealth can establish a prima facie case that Rachel Ann Miller committed forgery under 18 Pa.C.S. §4101(a)(2) based on the facts set forth in Affidavit_14.
+
+Rule:
+Under 18 Pa.C.S. §4101(a), a person is guilty of forgery if, with intent to defraud or injure, or with knowledge that he is facilitating a fraud or injury, the actor (1) makes, completes, executes, authenticates, issues, or transfers any writing so that it purports to be the act of another who did not authorize that act (or purports to be a copy of an original that does not exist). The writing must be a “writing” as defined in subsection (b). For a first‑degree misdemeanor, the writing need not be a government‑issued instrument or a will, deed, or contract; the elements above suffice.
+
+Elements to prove:
+1. Defendant made, completed, executed, authenticated, issued, or transferred a writing.
+2. The writing purports to be the act of another person.
+3. The other person did not authorize that act.
+4. Defendant acted with intent to defraud or injure, or with knowledge that the act would facilitate a fraud or injury.
+
+Analysis:
+1. **Execution of a Writing** – Rachel Miller endorsed a utility rebate check on the back with both “David Miller” and “Rachel Miller.” By signing David’s name, she executed the check, satisfying the first element.
+2. **Purports to Be the Act of Another** – The endorsement of “David Miller” makes it appear that David himself signed the check, satisfying the second element.
+3. **Lack of Authorization** – The affidavit states that David Miller, when contacted by the teller, verbally confirmed that he had asked his wife Rachel to sign his name and that she had “full power and authority to do so.” David later arrived in person with photo ID and re‑confirmed his authorization. Accordingly, the act was **authorized** by the purported principal. There is no factual allegation that David expressly denied authorizing the endorsement. Thus the third element—lack of authorization—is NOT satisfied.
+4. **Intent to Defraud or Knowledge of Fraud** – The affidavit provides no evidence that Rachel Miller intended to defraud the bank or anyone else, nor that she knew her endorsement would facilitate a fraud. The teller’s internal policy regarding off‑site endorsements does not itself establish fraudulent intent. Because the third element fails, the requisite intent element likewise cannot be proven.
+
+Conclusion:
+The Commonwealth is unlikely to meet the prima facie burden for a forgery charge under 18 Pa.C.S. §4101(a)(2). While Rachel Miller did execute the check and the endorsement purports to be David Miller’s act, the essential element that the act was **unauthorised** by David Miller is absent. Without lack of authorization, the statutory requirement for forgery is not met, and consequently the requisite fraudulent intent cannot be established. Accordingly, the State does not have a prima facie case; the elements satisfied are (1) execution of a writing and (2) the writing purports to be the act of another, but elements (3) lack of authorization and (4) intent to defraud are not satisfied.

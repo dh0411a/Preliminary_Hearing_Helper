@@ -1,0 +1,31 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Victoria Marie Santos committed forgery under 18 Pa.C.S. § 4101(a)(2).
+
+RULE:
+Under 18 Pa.C.S. § 4101(a), a person is guilty of forgery if, with intent to defraud or with knowledge that the act will facilitate a fraud, the actor (1) alters any writing of another without authority; or (2) makes, completes, executes, authenticates, issues, or transfers any writing that purports to be the act of another who did not authorize it; or (3) utters any such writing. The crime is satisfied when any one of the subsections (1)‑(3) is proved, provided the requisite intent is shown.
+
+ANALYSIS:
+1. **Alteration of a writing of another without authority (§4101(a)(1)).**
+   - Fact: The back of payroll check #44892, payable to Gregory Thorne, bore a handwritten endorsement reading “Gregory Thorne.”
+   - Fact: Handwriting analysis confirmed the endorsement matched Santos’ handwriting, not Thorne’s, and was a simulated forgery.
+   - Conclusion: The endorsement constitutes an alteration of another’s writing (the check) without Thorne’s authority. Element (1) is satisfied.
+
+2. **Making, completing, executing, authenticating, issuing, or transferring a writing that purports to be the act of another ( §4101(a)(2)).**
+   - Fact: Santos presented the endorsed check to a Wells Fargo teller and deposited the funds into her personal account.
+   - Fact: The check was presented as if Thorne had authorized the endorsement and the transaction.
+   - Conclusion: By depositing the check, Santos transferred a writing that purports to be Thorne’s authorized endorsement. Element (2) is satisfied.
+
+3. **Uttering a writing known to be forged ( §4101(a)(3)).**
+   - Fact: Santos physically delivered the check to the teller for deposit – an “utterance” of the instrument.
+   - Fact: The forensic analysis and Thorne’s affidavit establish Santos knew the endorsement was false.
+   - Conclusion: Santos uttered a forged writing knowingly. Element (3) is satisfied.
+
+4. **Intent to defraud or knowledge of facilitating fraud.**
+   - Fact: Santos deposited the $2,450 check and withdrew $2,000 in cash immediately thereafter, indicating a motive to obtain money.
+   - Fact: The complaint from Apex Logistics and the lack of authorization from Thorne demonstrate that Santos acted to obtain funds fraudulently.
+   - Conclusion: The intent to defraud is clear from the conduct and circumstances.
+
+Overall, each statutory element—alteration, transfer/utterance, and specific intent—finds factual support in the affidavit.
+
+CONCLUSION:
+The Commonwealth is likely to meet its prima facie burden for a forgery charge under 18 Pa.C.S. § 4101(a)(2). The affidavit provides sufficient factual allegations to satisfy at least one of the statutory alternatives (alteration of another’s writing) and demonstrates the requisite intent to defraud. Accordingly, a prima facie case exists.

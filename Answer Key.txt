@@ -1,0 +1,21 @@
+1. PF Case Established - AGENT CORRECT
+2. PF Case Established - AGENT CORRECT
+3. PF Case Established - AGENT CORRECT
+4. NO PF Case Established - AGENT CORRECT
+5. PF Case Established - AGENT CORRECT
+6. NO PF Case Established - AGENT CORRECT
+7. PF Case Established - AGENT CORRECT
+8. NO PF Case Established - AGENT CORRECT
+9. PF Case Established - AGENT CORRECT
+10. NO PF Case Established - AGENT CORRECT
+11. PF Case Established - AGENT CORRECT
+12. NO PF Case Established - AGENT CORRECT
+13. PF Case Established - AGENT CORRECT
+14. NO PF Case Established - AGENT CORRECT
+15. PF Case Established - AGENT CORRECT
+16. NO PF Case Established - AGENT CORRECT
+17. PF Case Established - AGENT CORRECT
+18. NO PF Case Established - AGENT CORRECT
+19. PF Case Established - AGENT CORRECT
+20. NO PF Case Established - AGENT CORRECT
+Test: NO PF Case Established - AGENT CORRECT

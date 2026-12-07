@@ -1,0 +1,34 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Arthur Montgomery Sterling committed forgery under 18 Pa.C.S. § 4101(a)(1) and (a)(2) based on the facts set out in the police affidavit.
+
+RULE:
+Under 18 Pa.C.S. § 4101(a), a person is guilty of forgery if, with intent to defraud or to facilitate a fraud, the actor:
+1. Alters any writing of another without his authority; **or**
+2. Makes, completes, executes, authenticates, issues, or transfers any writing so that it purports to be the act of another who did not authorize that act; **or**
+3. Utters any such forged writing.
+All elements of the specific subsection alleged must be shown.  The statute further requires (i) a specific writing (contract, deed, etc.) and (ii) the requisite intent to defraud or to know the writing will be used to perpetrate a fraud.
+
+ANALYSIS:
+
+Element (a)(1) – Alteration of another’s writing without authority.
+- Fact: Arthur Sterling made handwritten “redline” alterations to Section 4.2 of the licensing agreement (Affidavit §§ 3c‑d).
+- Fact: He possessed a March 10, 2026 Irrevocable Limited Power of Attorney and Voting Proxy expressly granting him full authority to “negotiate, amend, execute, re‑encumber, assign, and alter any and all corporate assets… necessary to facilitate institutional debt financing” (Affidavit § 2c).
+- Fact: The bank officer testified that Arthur disclosed the modifications and presented the POA to the bank (Affidavit § 3b).
+- Conclusion: Because a valid POA expressly authorized the very alterations at issue, the alteration was **not** without authority.  The statutory element (a)(1) is therefore **not satisfied**.
+
+Element (a)(2) – Execution of a writing purporting to be the act of another who did not authorize it.
+- Fact: Arthur signed the amended agreement in his capacity as CEO and as attorney‑in‑fact, attaching the POA as Exhibit C (Affidavit § 3a).
+- Fact: The bank officer confirmed that Arthur did not attempt to disguise the changes or misrepresent that another party (e.g., Jonathan Sterling) had signed; the POA was provided and the bank accepted the document as authorized (Affidavit § 3c).
+- Conclusion: The writing does **not** purport to be the act of a person who lacked authority.  Thus element (a)(2) is **not satisfied**.
+
+Element (a)(3) – Uttering a forged writing.
+- The affidavit does not allege that Arthur knowingly presented a writing he knew to be forged; on the contrary, he disclosed the POA and the bank accepted the document as valid.  Without a finding that he knowingly uttered a forged document, this element is **not satisfied**.
+
+Intent Requirement:
+- While the prosecution may allege intent to obtain a $12.5 million line of credit, the affidavit provides no evidence that Arthur acted with a fraudulent purpose beyond the scope of his POA.  The surrounding facts (board minutes, email from Jonathan confirming authority, and the bank’s acceptance) negate the requisite intent to defraud.
+
+CONCLUSION:
+The Commonwealth is unlikely to meet the prima facie burden for forgery under §§ 4101(a)(1) and (a)(2).  The affidavit demonstrates that Arthur Sterling possessed express authority—via a valid, irrevocable Power of Attorney and supporting corporate documentation—to alter and execute the licensing agreement.  Consequently, none of the statutory elements of forgery are satisfied, and the State does not have a prima facie case.
+
+Elements Satisfied: **None**.
+Elements Not Satisfied: (a)(1) alteration without authority; (a)(2) execution purporting to be unauthorized; (a)(3) utterance of a forged writing; requisite fraudulent intent.

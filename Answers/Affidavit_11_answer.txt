@@ -1,0 +1,23 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Justin Paul Palmer committed theft by unlawful taking under 18 Pa.C.S. § 3921(a) based on the facts alleged in Affidavit_11.
+
+RULE:
+Under 18 Pa.C.S. § 3921(a), a person is guilty of theft if, with respect to **movable property of another**, he (1) **unlawfully takes** or **exercises unlawful control over** that property **and** (2) does so **with intent to deprive** the owner thereof. All three elements—(i) movable property of another, (ii) unlawful taking or control, and (iii) intent to deprive—must be proven.
+
+ANALYSIS:
+1. **Movable Property of Another**
+   - Fact: The DeWalt 20V Combo Drill Kit, valued at $599.00, was inventory owned by Scranton Hardware Supply. The affidavit identifies the item as “movable property” (a drill kit) belonging to the store.
+   - Conclusion: This element is satisfied.
+
+2. **Unlawful Taking or Unlawful Control**
+   - Fact: Palmer selected the drill from the shelf, removed the security tag with wire cutters, placed the item in his shoulder bag, and left the store without paying. He exercised control over the property by concealing it and exiting the premises, thereby depriving the store of possession.
+   - The removal of the security tag and concealment constitute a taking that is not authorized by the owner; thus the taking is unlawful.
+   - Conclusion: This element is satisfied.
+
+3. **Intent to Deprive**
+   - Fact: Upon arrest, Palmer, under Miranda warnings, admitted he intended to take the drill to sell at a pawn shop for cash. This admission demonstrates the specific intent to permanently deprive the store of the drill’s value.
+   - The intent is clearly expressed; no further inferential facts are needed.
+   - Conclusion: This element is satisfied.
+
+CONCLUSION:
+All statutory elements of theft by unlawful taking under § 3921(a) are met by the factual allegations in Affidavit_11. Accordingly, the Commonwealth can satisfy the prima facie burden of proof and proceed with the charge. The elements satisfied are: (i) movable property of another, (ii) unlawful taking/control, and (iii) intent to deprive.

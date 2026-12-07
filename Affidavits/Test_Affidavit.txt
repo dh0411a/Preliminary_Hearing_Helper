@@ -1,0 +1,67 @@
+================================================================================
+POLICE AFFIDAVIT OF PROBABLE CAUSE
+COMMONWEALTH OF PENNSYLVANIA
+PHILADELPHIA COUNTY
+MAGISTERIAL DISTRICT COURT 01-1-05
+================================================================================
+
+AFFIANT: Senior Detective Evelyn Vance, Badge #3904, Financial Crimes Unit, Philadelphia Police Dept.
+DEFENDANT: Arthur Montgomery Sterling, DOB: 11/14/1978, 4122 Delancey Place, Philadelphia, PA
+STATUTORY CHARGE(S): 18 Pa.C.S. § 4101(a)(1) & (a)(2) - Forgery (Felony 2nd Degree)
+
+--------------------------------------------------------------------------------
+STATEMENT OF PROBABLE CAUSE
+--------------------------------------------------------------------------------
+
+1. BACKGROUND AND PARTIES INVOLVED:
+On October 14, 2026, the Philadelphia Police Department Financial Crimes Unit initiated an investigation into an alleged corporate document forgery involving Sterling & Sterling BioTech Innovations, Inc. (hereinafter "Sterling BioTech"), a Delaware corporation headquartered at 1800 Market Street, Suite 2200, Philadelphia, PA. The complainant, Jonathan Vance Sterling (brother of the Defendant and 40% equity shareholder), reported that on October 2, 2026, Defendant Arthur Montgomery STERLING presented an altered commercial property conveyance deed and an amended corporate licensing agreement to Fulton First National Bank in order to secure a $12,500,000 commercial line of credit.
+
+2. CONVOLUTED TIMELINE OF EVENTS AND TRANSACTIONAL HISTORY:
+A comprehensive audit of corporate records, digital server logs, physical evidence, and bank disclosures revealed the following multi-phased sequence of events:
+
+   a. Initial Licensing Agreement (June 15, 2024):
+      Sterling BioTech executed an intellectual property assignment agreement transferring Patent US-1094821 ("Targeted Cellular Delivery Vectors") to a wholly-owned subsidiary, Sterling IP Holdings LLC. The original agreement required unanimous consent of all class A shareholders (Arthur Sterling, Jonathan Sterling, and Dr. Helena Rostova) for any subsequent encumbrance, licensing, or transfer exceeding $1,000,000.
+
+   b. Corporate Restructuring and Proxy Grant (March 10, 2026):
+      Following a board resolution passed during the Q1 Shareholders Meeting (recorded in corporate minutes by Corporate Secretary Marcus Thorne, Esq.), Jonathan Sterling granted an Irrevocable Limited Power of Attorney and Voting Proxy to Arthur STERLING. This power of attorney explicitly granted Arthur STERLING full executive authority to "negotiate, amend, execute, re-encumber, assign, and alter any and all corporate assets, patent assignments, deeds, and licensing contracts necessary to facilitate institutional debt financing for Phase III clinical trial capitalization."
+
+   c. Draft Amendments and Redline Negotiations (September 18-28, 2026):
+      Between September 18 and September 28, 2026, outside corporate counsel at DLA Piper LLP drafted amendments to the IP licensing contract to satisfy underwriting conditions set forth by Fulton First National Bank. On September 24, 2026, Arthur STERLING made handwritten alterations ("redline markups") to Section 4.2 of the Licensing Agreement, modifying the liability release clause and inserting a collateral pledge of Patent US-1094821.
+
+   d. The Alleged Forgery Incident (October 2, 2026):
+      On October 2, 2026, Arthur STERLING presented the finalized, modified agreement containing his handwritten markups and executed signature to Vice President of Commercial Lending Gregory Hayes at Fulton First National Bank. On October 5, 2026, Jonathan Sterling discovered the collateral encumbrance during a routine audit and filed a criminal complaint with the Philadelphia District Attorney's Office, alleging Arthur STERLING fraudulently forged his authorization and altered the document without legal authority under 18 Pa.C.S. § 4101.
+
+3. FORENSIC DOCUMENT ANALYSIS AND WITNESS INVESTIGATION:
+Financial Crimes Detective Evelyn Vance conducted forensic inspection and witness depositions:
+
+   a. Forensic Document Analysis:
+      On October 22, 2026, Pennsylvania State Police Questioned Document Examiner Sandra Lin analyzed the original documents submitted to Fulton First National Bank. Examiner Lin confirmed that the handwritten markups on Section 4.2 were penned by Arthur STERLING. However, Examiner Lin noted that the document did not contain a counterfeit signature of Jonathan Sterling; rather, Arthur STERLING executed the document strictly in his capacity as CEO and Attorney-in-Fact, attaching the executed March 10, 2026 Power of Attorney as Exhibit C.
+
+   b. Corporate Secretary & Outside Counsel Depositions:
+      Corporate Secretary Marcus Thorne, Esq. produced verified board minutes from March 10, 2026, along with email correspondence dated September 22, 2026, in which Jonathan Sterling explicitly stated: "Arthur has full authority to make whatever contract changes Fulton Bank demands to close the credit line."
+
+   c. Bank Officer Interview:
+      Bank VP Gregory Hayes stated under oath that Arthur STERLING disclosed all handwritten modifications prior to execution, provided the valid March 10 Power of Attorney, and made no effort to disguise the changes or misrepresent corporate consent.
+
+4. POLICE ARREST DECISION:
+Despite receiving copies of the valid March 10, 2026 Irrevocable Power of Attorney, the corporate board minutes, and written confirmation from outside counsel verifying Arthur STERLING's legal authority to alter and execute the contract documents, investigating officers acceded to pressure from complainant Jonathan Sterling during ongoing civil litigation. Responding officers placed Arthur Montgomery STERLING under arrest on November 10, 2026, charging him with Forgery under 18 Pa.C.S. § 4101(a)(1) & (a)(2).
+
+
+AFFIANT VERIFICATION AND OATH
+--------------------------------------------------------------------------------
+I, the undersigned Affiant, hereby state under oath that the facts set forth in 
+this Affidavit of Probable Cause are true and correct to the best of my knowledge, 
+information, and belief, subject to the penalties of 18 Pa.C.S. § 4904 (relating 
+to unsworn falsification to authorities).
+
+
+______________________________________           Date: December 02, 2026
+Signature of Affiant Officer
+
+
+Sworn to and subscribed before me this 2nd day of December, 2026.
+
+
+______________________________________
+Magisterial District Judge
+================================================================================

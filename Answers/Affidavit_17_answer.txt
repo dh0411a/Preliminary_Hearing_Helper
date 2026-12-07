@@ -1,0 +1,19 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case that Victor Manuel Ramirez committed kidnapping under 18 Pa.C.S. § 2901(a)(3) (i.e., unlawful removal or confinement with the intent to inflict bodily injury or terrorize the victim).
+
+RULE:
+18 Pa.C.S. § 2901(a) defines kidnapping as follows:
+1. The defendant unlawfully removes another a substantial distance from the place where he is found **or** unlawfully confines another for a substantial period in a place of isolation; **and**
+2. The defendant acts with any of the following intents: (1) to hold for ransom or reward, (2) to facilitate the commission of a felony or flight thereafter, (3) **to inflict bodily injury on or to terrorize the victim or another**, or (4) to interfere with governmental functions.  (b)(1) further requires that the removal or confinement be accomplished by force, threat, or deception.
+For a prima facie case, the prosecution must present evidence sufficient to support each element of the offense; the judge does not need to determine guilt, only that the alleged facts could satisfy the statutory elements.
+
+ANALYSIS:
+1. **Unlawful removal a substantial distance** – The affidavit states that Ramirez “grabbing Abbott around the neck, forcing her into the rear cargo area of a Ford Transit van, and driving away at high speed” from the Wyoming Valley Mall parking lot to a remote commercial garage on Empire Street.  This move clearly constitutes a substantial distance and was accomplished by force (grabbing the victim’s neck).  *Fact matches element.*
+2. **Unlawful confinement in a place of isolation** – At the garage, officers found Abbott “tied to a chair with zip‑ties inside a windowless storage closet.”  A windowless closet is a place of isolation, and the zip‑ties constitute confinement.  *Fact matches element.*
+3. **Intent to inflict bodily injury or terrorize** – The affidavit notes that Abbott screamed for help, was hauled by the neck, and later was discovered bound in a closet.  The use of force, the threatening environment, and the act of placing the victim in a confined, isolated space demonstrate an intent to terrorize.  While the affidavit also cites a ransom demand (which would satisfy intent (1)), the presence of terrorizing conduct satisfies intent (3) as required by the charge.  *Fact (or surrounding facts) supports element.*
+4. **Act performed by force, threat, or deception** – The victim was physically restrained (force) and threatened with further harm (implicit in the kidnapping and ransom demand).  *Fact matches element.*
+
+CONCLUSION:
+The affidavit provides sufficient factual allegations to satisfy each statutory element of kidnapping under 18 Pa.C.S. § 2901(a)(3).  Accordingly, the Commonwealth is likely to establish a prima facie case that Victor Manuel Ramirez unlawfully removed and confined Hannah Abbott with the intent to terrorize (and also to demand ransom).  All required elements—unlawful removal, substantial distance, confinement in isolation, and intent to terrorize—are supported by the affidavit’s facts.
+
+Therefore, the State should be able to satisfy the prima facie burden for the charged offense.

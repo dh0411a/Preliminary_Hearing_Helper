@@ -1,0 +1,19 @@
+ISSUE:
+Whether the Commonwealth can establish a prima facie case against Derek Scott Howard for theft by unlawful taking under 18 Pa.C.S. § 3921(a) based on the facts set forth in Affidavit_12.
+
+RULE:
+Under 18 Pa.C.S. § 3921(a), a person is guilty of theft when the defendant (1) takes, or (2) exercises unlawful control over, movable property of another, and (3) does so with the intent to deprive the owner of that property. All three elements must be proven for a prima facie case.
+
+ANALYSIS:
+1. Movable Property of Another – The lawn tractor is movable property. The affidavit identifies the owner as Arthur Howard, the father of the defendant, who, according to the SMS, is the lawful owner of the mower. Thus the property is “of another.”
+   • Fact: Text messages from Arthur Howard explicitly state he is the owner and gave permission to Derek.
+   • Conclusion: Element satisfied.
+2. Unlawful Taking / Unlawful Control – The statute requires the taking or control to be unlawful. The affidavit shows Derek possessed a written, time‑stamped SMS from the owner authorizing him to take and use the mower for three days. There is no indication of force, secrecy, or lack of consent. The complainant, Charles Howard, is not the owner; his objection is based on a family feud, not lack of authority.
+   • Fact: “Derek, please take the riding mower from the main garage and use it …” – a clear authorization.
+   • Conclusion: The taking was lawful; the unlawful‑taking element is NOT satisfied.
+3. Intent to Deprive – Theft requires intent to permanently or temporarily deprive the owner of the property. Derek’s purpose, as indicated by the text, was to cut grass on the rental property, a temporary, authorized use. There is no evidence of intent to keep the mower or deny the owner its use.
+   • Fact: No statement or conduct indicating intent to keep the mower; the text shows permission for limited use.
+   • Conclusion: Intent to deprive is NOT satisfied.
+
+CONCLUSION:
+The Commonwealth cannot establish a prima facie case for theft under § 3921(a) because the essential elements of unlawful taking and intent to deprive are lacking. While the property is movable and belongs to another, the defendant acted with the owner's express consent, rendering the taking lawful and lacking the requisite intent. Accordingly, the state is unlikely to survive a motion to dismiss on the grounds that the charge is unsupported by the affidavit facts.

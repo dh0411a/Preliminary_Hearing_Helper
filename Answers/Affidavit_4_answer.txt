@@ -1,0 +1,34 @@
+ISSUE:
+Whether the State, based on Affidavit_4, can establish a prima facie case that Jason Miller committed aggravated assault under 18 Pa.C.S. § 2702.
+
+RULE:
+Under 18 Pa.C.S. § 2702(a), a person is guilty of aggravated assault if he:
+1) attempts to cause serious bodily injury to another, or causes such injury intentionally, knowingly, or recklessly under circumstances manifesting extreme indifference to the value of human life; (or any of the other listed subsections, e.g., against officers, with a deadly weapon, etc.).
+Each element required for a prima facie case under subsection (a)(1) is:
+- (i) a victim;
+- (ii) the defendant’s act of striking or otherwise causing bodily injury;
+- (iii) intent, knowledge, or recklessness;
+- (iv) the injury must be "serious bodily injury" (defined in Pa. statutes as injury that creates a substantial risk of death, incapacity, or lasting disfigurement, etc.);
+- (v) the circumstances must manifest extreme indifference to human life (often inferred from the nature, location, or number of blows).
+If the prosecution relies on a different subsection, the corresponding elements must be satisfied (e.g., use of a deadly weapon, victim being an officer, child victim, etc.).
+
+ANALYSIS:
+1. Victim – Affidavit confirms an adult male victim was present and sustained injuries. ✔️
+2. Defendant’s act – Victim and witness statements allege Miller "struck him multiple times" during an argument. This satisfies the act element of causing bodily injury. ✔️
+3. Mens Rea – The affidavit indicates the victim reported Miller struck him during an argument. While intent is not expressly stated, the repeated striking can support a finding of intentional or reckless conduct. ✔️ (subject to inference).
+4. Serious Bodily Injury – The affidavit merely notes "injuries to his face and head" but provides no detail on the severity (e.g., fractures, loss of consciousness, disfigurement). Pennsylvania law requires proof that the injury is "serious." Without explicit evidence of seriousness, this element is **not supported** by the affidavit.
+5. Extreme Indifference – No facts in the affidavit describe circumstances that manifest extreme indifference to the value of human life (e.g., beating a defenseless person, use of a weapon, location in a vulnerable setting). Therefore, this element is **not supported**.
+6. Alternate Subsections – The affidavit does not mention a deadly weapon, an officer or protected class victim, a child under six or thirteen, or any other condition listed in §§2702(a)(2)‑(9). Consequently, none of those alternative elements are met.
+
+CONCLUSION:
+The State **cannot** meet a prima facie case for aggravated assault under 18 Pa.C.S. § 2702(a)(1) because the affidavit fails to demonstrate that the victim suffered *serious* bodily injury and that the circumstances manifest extreme indifference to human life. The other subsections of the statute are likewise unsupported by the facts.
+
+PRIMA FACIE SUMMARY:
+- Element 1 (victim) – Supported.
+- Element 2 (defendant’s act) – Supported.
+- Element 3 (intent/knowledge/recklessness) – Inferred, likely supported.
+- Element 4 (serious bodily injury) – **Not supported** (injury severity not detailed).
+- Element 5 (extreme indifference) – **Not supported** (no facts indicating).
+- Alternative subsection elements – **Not supported**.
+
+Overall, the affidavit does not provide sufficient factual basis for the State to satisfy all required elements; therefore, a prima facie case for aggravated assault is lacking.
