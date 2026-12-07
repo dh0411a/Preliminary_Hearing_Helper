@@ -8,7 +8,7 @@ The initial stages of the program were able to identify when the prima facie ele
 
 The final hurdle for this program was making it more user-friendly. I wanted to ensure that the analysis document that was created was formatted in a consistent manner so that in a real-world use scenario an attorney would be able to upload the day’s caseload and be able to quickly parse through and determine which cases might require more attention. To do this, I instructed the agent to format the analysis document based on an IRAC format and gave specific instructions on how to format the conclusion. While the analysis for each crime will be different, the conclusion for a prima facie burden will be the same: either it is likely met or it is not met. By prompting the agent to conclude on this overall prima facie determination and then identify which elements were satisfied or unmet, the agent created a more consistently formatted analysis document which makes it easier for an attorney to make sense of what kind of cases they have for the day.
 
-
+(An affidavit has been provided for test-runs by the Professor in the affidavits folder called "Test_Affidavit.txt")
 
 Instructions:
 
