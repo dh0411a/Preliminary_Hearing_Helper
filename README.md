@@ -18,7 +18,7 @@ Instructions:
    - Select a .txt file to upload.
 2. Make sure the criminal statute to be evaluated is in the PA_Statutes folder. If the statute that is the substance of the affidavit is not present, then that could     create issues. 
     - (Additional statutes can be added, but a selection of commonly occurring crimes are already in the program).
-    - Statutes can by right clicking on the PA_Statutes folder and uploading a .txt file containing the statute.
+    -  Other statutes can be added by right clicking on the PA_Statutes folder and uploading a .txt file containing the statute.
 3. When all the prerequisite files are uploaded, open the agent.py file by clicking on it (in the Explorer sidebar on the left of the page).
 4. Input the file name of the affidavit you want analyzed into the program.
     - Scroll down in the program to line 82 where it says “content”: “Act as a legal analyst..
